@@ -9,14 +9,25 @@ App pessoal de **repetição espaçada** para estudar **inglês e italiano**, co
 - **Repetição espaçada com FSRS** (`ts-fsrs`), com sessões por tempo disponível (Ideal, Bom, Médio, Curtinho).
 - **Conteúdo próprio:** currículo original em inglês e italiano, mais cartas criadas pelo usuário.
 
-## Stack prevista
+## Stack
 
-Next.js (PWA) · Supabase (auth, Postgres) · Vercel · IndexedDB (dados locais) · Framer Motion
+Next.js 16 (App Router, PWA) · Tailwind 4 · Framer Motion · Supabase (auth + Postgres, RLS) · Vercel
+
+## Rodando localmente
+
+```bash
+cp .env.example .env.local   # preencha com a URL e a chave publishable do Supabase
+npm install
+npm run dev
+```
 
 ## Estrutura
 
+- `app/` rotas: `/` apresentação, `/entrar` login/cadastro, `/(app)` área logada (início, repertório, palavras, progresso)
+- `components/` marca animada, barra inferior, menu da conta
+- `lib/` cliente Supabase e autenticação (sessão persistente: entra direto depois do primeiro login)
 - `branding/` logos e ícones (SVG)
 
 ## Status
 
-Fase 1: fundação (repositório, projeto, banco, CI).
+Fase 1 concluída: fundação, design, apresentação, login, casca do app. Próximo: motor FSRS, tela de estudo e sincronização offline.
