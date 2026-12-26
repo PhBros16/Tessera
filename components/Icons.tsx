@@ -18,3 +18,9 @@ export const MailIcon = ({ className, size }: P) => (<svg {...base(size)} classN
 export const ArrowIcon = ({ className, size }: P) => (<svg {...base(size)} className={className}><path d="M5 12h14M13 6l6 6-6 6" /></svg>);
 export const LogoutIcon = ({ className, size }: P) => (<svg {...base(size)} className={className}><path d="M14 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 8l-4 4 4 4M6 12h9" /></svg>);
 export const SparkIcon = ({ className, size }: P) => (<svg {...base(size)} className={className} fill="currentColor" stroke="none"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z" /></svg>);
+export const PlusIcon = ({ className, size }: P) => (<svg {...base(size)} className={className}><path d="M12 5v14M5 12h14" /></svg>);
+export const ChevronIcon = ({ className, size }: P) => (<svg {...base(size)} className={className}><path d="m9 6 6 6-6 6" /></svg>);
+export const CloseIcon = ({ className, size }: P) => (<svg {...base(size)} className={className}><path d="M6 6l12 12M18 6 6 18" /></svg>);
+export const SpeakerIcon = ({ className, size }: P) => (<svg {...base(size)} className={className}><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor" /><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11" /></svg>);
+export const CheckIcon = ({ className, size }: P) => (<svg {...base(size)} className={className}><path d="m5 12.5 4.5 4.5L19 7.5" /></svg>);
+export const FlipIcon = ({ className, size }: P) => (<svg {...base(size)} className={className}><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5M20 4v4.5h-4.5M20 12a8 8 0 0 1-13.7 5.6L4 15.5M4 20v-4.5h4.5" /></svg>);

@@ -31,3 +31,13 @@ npm run dev
 ## Status
 
 Fase 1 concluída: fundação, design, apresentação, login, casca do app. Próximo: motor FSRS, tela de estudo e sincronização offline.
+
+## Testes
+
+```bash
+npm test   # FSRS, filas por modo de tempo, dia de estudo (virada às 4h) e streak
+```
+
+## Como funciona o offline
+
+Tudo o que você estuda é gravado primeiro no aparelho (IndexedDB, via Dexie), na hora de cada resposta. Uma fila de envio leva os registros ao Supabase quando há internet; revisões são imutáveis e idempotentes, então reenviar nunca duplica nem perde nada.
